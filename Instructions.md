@@ -47,7 +47,7 @@ Startup Blender with the Navcam-importer addon installed and paste the copied fi
 
 ![mpbl_navcamname_import](http://i.imgur.com/m7yQJE8.jpg)
 
-Press OK and be patient, the addon will now download the corresponding image and depth map and stitch the data together into a UV textured mesh. The process takes about a minute to complete. Blender will be unresponsive but you can follow the status of the addon in the terminal window. When the addon is finished you can press render immediately.
+Press OK and be patient, the addon will now download the corresponding image and depth map and stitch the data together into a UV textured mesh. The process takes about a minute to complete. Blender will be unresponsive but the progress of the addon can be followed in the terminal window. When the addon is finished Blender can  render the scene immediately.
 
 ![mpbl_import_render_result](http://i.imgur.com/ymcIuSH.jpg)
 
