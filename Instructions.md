@@ -24,7 +24,7 @@ To keep updated about the PDS release schedule check the following links:
 http://pds-geosciences.wustl.edu/missions/msl/  
 http://pds-geosciences.wustl.edu/missions/mer/  
 
-### Get Navcam filenames from the Midnight Planets app.
+### Get Navcam filenames from the Midnight Planets app
 
 Start the Midnight Planets app. Initially it will show images from multiple camera's. To show only Navcam images follow the steps in this image.
 
@@ -35,7 +35,7 @@ For Spirit and Opportunity the filenames are 27 characters long.
 
 ![mp_getnavcamimagename](http://i.imgur.com/ZknGd3y.jpg)
 
-### Get Navcam filenames from the Midnight Planets website.
+### Get Navcam filenames from the Midnight Planets website
 
 Open www.midnightplanets.com in a browser. Select an appropriate rover/sol combination and check the thumbnail tooltips on the page for left Navcam images. Click the thumbnail and the following page will display the image filename. Copy it.
 
@@ -50,3 +50,4 @@ Startup Blender with the Navcam-importer addon installed and paste the copied fi
 Press OK and be patient, the addon will now download the corresponding image and depth map and stitch the data together into a UV textured mesh. The process takes about a minute to complete. Blender will be unresponsive but you can follow the status of the addon in the terminal window. When the addon is finished you can press render immediately.
 
 ![mpbl_import_render_result](http://i.imgur.com/ymcIuSH.jpg)
+
