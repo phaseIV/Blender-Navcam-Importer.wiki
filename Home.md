@@ -4,7 +4,7 @@ For autonomous driving on Mars every rover is equipped with a set of (Left and R
 
 ### Obtain Navcam image filenames
 
-To find Navcam image filenames there is an excellent MAC/IOS application called Midnight Planets written by Mike Howard. This app can be downloaded from the [App Store](https://itunes.apple.com/us/app/midnight-planets/id556475069?ls=1&mt=12) and allows you to follow the rovers Spirit, Opportunity and Curiosity almost in realtime. Non mac users can find Navcam filenames on these websites:  
+To find Navcam image filenames there is the excellent mac/ios application Midnight Planets written by Mike Howard. This app can be downloaded from the [App Store](https://itunes.apple.com/us/app/midnight-planets/id556475069?ls=1&mt=12) and allows you to follow the rovers Spirit, Opportunity and Curiosity almost in realtime. Non mac users can find Navcam filenames on these websites:  
 http://www.midnightplanets.com/  (for all three rovers)  
 http://www.curiositymsl.com/ (for Curiosity only)  
 
