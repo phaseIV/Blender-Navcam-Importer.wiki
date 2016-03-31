@@ -11,11 +11,11 @@ Note that the Midnight Planets app as well as mentioned websites show the most r
 - Opportunity, from sol 1 to sol 4140.
 - Spirit, from sol 1 to sol 2186. 
 
-To keep updated about the PDS release schedule check the following links:
-http://pds-geosciences.wustl.edu/missions/msl/
-http://pds-geosciences.wustl.edu/missions/mer/
+To keep updated about the PDS release schedule check the following links:  
+http://pds-geosciences.wustl.edu/missions/msl/  
+http://pds-geosciences.wustl.edu/missions/mer/  
 
-## Get Navcam filenames from the Midnight Planets app.
+### Get Navcam filenames from the Midnight Planets app.
 
 Start the Midnight Planets app. Initially it will show images from multiple camera's. To show only Navcam images follow the steps in this image.
 
@@ -26,13 +26,13 @@ For Spirit and Opportunity the filenames are 27 characters long.
 
 ![mp_getnavcamimagename](http://i.imgur.com/ZknGd3y.jpg)
 
-## Get Navcam filenames from the Midnight Planets website.
+### Get Navcam filenames from the Midnight Planets website.
 
 Open www.midnightplanets.com in a browser. Select an appropriate rover/sol combination and check the thumbnail tooltips on the page for left Navcam images. Click the thumbnail and the following page will show the image filename. Copy it.
 
 ![mp-web-page-both](http://i.imgur.com/505OOMe.jpg)
 
-## Using the Blender Navcam importer addon
+### Using the Blender Navcam importer addon
 
 Startup Blender with the navcam-import addon installed and paste the copied filename into the popup menu of the addon.
 
