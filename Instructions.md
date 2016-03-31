@@ -34,7 +34,7 @@ For Spirit and Opportunity the filenames are 27 characters long.
 
 ### Get Navcam filenames from the Midnight Planets website.
 
-Open www.midnightplanets.com in a browser. Select an appropriate rover/sol combination and check the thumbnail tooltips on the page for left Navcam images. Click the thumbnail and the following page will show the image filename. Copy it.
+Open www.midnightplanets.com in a browser. Select an appropriate rover/sol combination and check the thumbnail tooltips on the page for left Navcam images. Click the thumbnail and the following page will display the image filename. Copy it.
 
 ![mp-web-page-both](http://i.imgur.com/505OOMe.jpg)
 
@@ -44,7 +44,6 @@ Startup Blender with the navcam-import addon installed and paste the copied file
 
 ![mpbl_navcamname_import](http://i.imgur.com/m7yQJE8.jpg)
 
-Press OK and be patient, the addon will now download the corresponding image and depth map and stitch the data together into a single UV textured mesh. The process takes about a minute to complete. Blender will be unresponsive but you can follow the status of the addon in the terminal window.
-When the addon is finished you can press render immediately.
+Press OK and be patient, the addon will now download the corresponding image and depth map and stitch the data together into a UV textured mesh. The process takes about a minute to complete. Blender will be unresponsive but you can follow the status of the addon in the terminal window. When the addon is finished you can press render immediately.
 
 ![mpbl_import_render_result](http://i.imgur.com/ymcIuSH.jpg)
