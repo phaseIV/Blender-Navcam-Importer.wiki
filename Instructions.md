@@ -1,12 +1,14 @@
 ### Introduction to Navcam images
 
-For autonomous driving on Mars every rover is equipped with a set of (Left and Right) Navigation camera's. From the photo's made with these Navcam's a depth map is computed which is used by the rover to avoid collisions with rocks or other obstacles. These depth maps, which are basically digitized Martian landscapes, get transmitted back to earth with all other obtained data and after a four month period they appear online in the Planetary Data System Imaging archive from NASA.  
+For autonomous driving on Mars every rover is equipped with a set of (Left and Right) Navigation camera's. From the photo's made with these Navcam's a depth map is computed which is used by the rover to avoid collisions with rocks or other obstacles. These depth maps, which are basically digitized Martian landscapes, get transmitted back to earth with all other obtained data and after a four month period they appear online in the Planetary Data System Imaging archive from NASA.
+ 
 The Navcam-importer addon is able to locate and decode these depth maps and import them into Blender. The only thing required is the filename of a valid Left Navcam image to retrieve the corresponding image and depth data from the NASA/PDS archive.
 
 ### Obtain Navcam image filenames
 
-To find Navcam image filenames there is the excellent mac/ios application Midnight Planets written by Mike Howard. This app can be downloaded from the [App Store](https://itunes.apple.com/us/app/midnight-planets/id556475069?ls=1&mt=12) and allows you to follow the rovers Spirit, Opportunity and Curiosity almost in realtime.  
-Non mac users can find Navcam filenames on these websites:  
+To find Navcam image filenames there is the excellent mac/ios application Midnight Planets written by Mike Howard. This app can be downloaded from the [App Store](https://itunes.apple.com/us/app/midnight-planets/id556475069?ls=1&mt=12) and allows you to follow the rovers Spirit, Opportunity and Curiosity almost in realtime.
+
+Alternatively, Navcam filenames can be found on these websites:  
 http://www.midnightplanets.com/  (for all three rovers)  
 http://www.curiositymsl.com/ (for Curiosity only)  
 
