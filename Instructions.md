@@ -38,9 +38,9 @@ Open www.midnightplanets.com in a browser. Select an appropriate rover/sol combi
 
 ![mp-web-page-both](http://i.imgur.com/505OOMe.jpg)
 
-### Using the Blender Navcam importer addon
+### Using the Blender Navcam-importer addon
 
-Startup Blender with the navcam-import addon installed and paste the copied filename into the popup menu of the addon.
+Startup Blender with the Navcam-importer addon installed and paste the copied filename into the popup menu of the addon.
 
 ![mpbl_navcamname_import](http://i.imgur.com/m7yQJE8.jpg)
 
