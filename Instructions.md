@@ -2,7 +2,10 @@
 
 For autonomous driving on Mars every rover is equipped with a set of (Left and Right) Navigation camera's. From the photo's made with these Navcam's a depth map is computed which is used by the rover to avoid collisions with rocks or other obstacles. These depth maps, which are basically digitized Martian landscapes, get transmitted back to earth with all other obtained data and after a four month period they appear online in the Planetary Data System Imaging archive from NASA.
  
-The Navcam-importer addon is able to locate and decode these depth maps and import them into Blender. The only thing required is the filename of a valid Left Navcam image to retrieve the corresponding image and depth data from the NASA/PDS archive.
+The Navcam-importer addon is able to locate and decode these depth maps and import them into Blender. The only thing required is the filename of a valid Left Navcam image to retrieve the corresponding image and depth data from the NASA/PDS archive. Example filenames are:  
+- for Spirit:        2N227484705MRDAS2JP1981L0M1  
+- for Opportunity:   1N142657823MRD3221P1971L0M1
+- for Curiosity:     NLB_499684210EDR_F0501222NCAM00290M_
 
 ### Obtain Navcam image filenames
 
