@@ -4,9 +4,9 @@ For autonomous driving on Mars every rover is equipped with a set of (Left and R
 
 ### Obtain Navcam image filenames
 
-To find these Navcam image filenames there is an excellent MAC/IOS application called Midnight Planets written by Mike Howard. This app can be downloaded from the App Store and allows you to follow the rovers Spirit, Opportunity and Curiosity almost in realtime. Non mac users can find Navcam filenames on these websites:
-http://www.midnightplanets.com/  (for all three rovers)
-http://www.curiositymsl.com/ (for Curiosity only)
+To find Navcam image filenames there is an excellent MAC/IOS application called Midnight Planets written by Mike Howard. This app can be downloaded from the [App Store](https://itunes.apple.com/us/app/midnight-planets/id556475069?ls=1&mt=12) and allows you to follow the rovers Spirit, Opportunity and Curiosity almost in realtime. Non mac users can find Navcam filenames on these websites:  
+http://www.midnightplanets.com/  (for all three rovers)  
+http://www.curiositymsl.com/ (for Curiosity only)  
 
 Note that the Midnight Planets app as well as mentioned websites show the most recent received images first. These images will not work because the addon requires the depth maps which become available four months after image retrieval. At time of writing, the addon will work with Navcam photo's taken in the following time ranges, measured in Martian days (Sols). 
 - Curiosity, from sol 1 to sol 1159.
@@ -23,7 +23,7 @@ Start the Midnight Planets app. Initially it will show images from multiple came
 
 ![mp_selectnavcam](http://i.imgur.com/QuA052m.jpg)
 
-To obtain the Left Navcam image filename for a Curiosity image, follow the steps on the next image. Select all 36 characters of the name, including the trailing underscore, and copy it.
+To obtain the Left Navcam image filename for Curiosity, follow the steps on the next image. Select all 36 characters of the name, including the trailing underscore, and copy it.
 For Spirit and Opportunity the filenames are 27 characters long.
 
 ![mp_getnavcamimagename](http://i.imgur.com/ZknGd3y.jpg)
