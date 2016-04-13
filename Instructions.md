@@ -15,7 +15,7 @@ Alternatively, Navcam filenames can be found on these websites:
 http://www.midnightplanets.com/  (for all three rovers)  
 http://www.curiositymsl.com/ (for Curiosity only)  
 
-Note that the Midnight Planets app as well as both websites show the most recent received images first. These images will not work because the addon requires the depth maps which become available four months after image retrieval. At time of writing, the addon will work with Navcam photo's taken in the following time ranges, measured in Martian days (Sols). 
+Note that the Midnight Planets app as well as both websites show the most recent received images first. These images will not work because the addon requires the depth maps which become available four months after image retrieval. At time of writing, the addon will work with Navcam photo's taken in the following mission time ranges, measured in Martian days (Sols). 
 - Curiosity, from sol 1 to sol 1159.
 - Opportunity, from sol 1 to sol 4140.
 - Spirit, from sol 1 to sol 2186. 
